@@ -1,5 +1,5 @@
 {
-  "name": "todoapp",
+  "name": "todo-check-list",
   "description": "Interactive Todo Check List web app with JavaScript DOM manipulation, click and Enter key event listeners, localStorage persistence, task completion checkboxes, and automatic user profiles.",
   "author": {
     "name": "Maciej Twaróg",
@@ -7,10 +7,9 @@
   },
   "private": true,
   "type": "module",
-  "homepage": "https://react-cool-todo-app.netlify.app/",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/maciekt07/TodoApp.git"
+    "url": "git+https://github.com/Mohan4548/Todo_check_list.git"
   },
   "license": "MIT",
   "scripts": {

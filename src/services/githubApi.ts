@@ -1,8 +1,7 @@
 import type { GitHubBranchResponse, GitHubInfoResponse, GitHubRepoResponse } from "../types/github";
-import { showToast } from "../utils";
 
-const username = "maciekt07";
-const repo = "TodoApp";
+const username = "Mohan4548";
+const repo = "Todo_check_list";
 const branch = "main";
 
 const repoURL = `https://api.github.com/repos/${username}/${repo}`;
@@ -32,34 +31,15 @@ export const fetchGitHubInfo = async (): Promise<GitHubInfoResponse> => {
         repoData,
         branchData,
       };
-    } else {
-      // Check if rate limit exceeded
-      if (repoResponse.status === 403 && branchResponse.status === 403) {
-        if (process.env.NODE_ENV === "development") return EMPTY_GITHUB_INFO; // Skip in dev mode
-        showToast("Github API rate limit exceeded temporarily for your IP address.", {
-          type: "error",
-          disableVibrate: true,
-        });
-      }
-      // Handle not found
-      if (repoResponse.status === 404 || branchResponse.status === 404) {
-        console.error("GitHub API Error: Repository or branch not found (404).");
-        return EMPTY_GITHUB_INFO;
-      }
-      throw new Error(
-        `Failed to fetch repository or branch information: ${repoResponse.status}, ${branchResponse.status}`,
-      );
     }
+
+    // Fail quietly on rate limits or missing public metadata so production UI stays clean
+    console.warn(
+      `GitHub metadata unavailable (${repoResponse.status}, ${branchResponse.status}).`,
+    );
+    return EMPTY_GITHUB_INFO;
   } catch (error: unknown) {
-    if (error instanceof Error) {
-      console.error("GitHub fetch error:", error.message);
-    } else {
-      console.error("Unknown error:", error);
-    }
-    if (navigator.onLine) {
-      showToast("Failed to fetch GitHub API.", { type: "error", disableVibrate: true });
-    }
+    console.warn("GitHub fetch skipped:", error instanceof Error ? error.message : error);
+    return EMPTY_GITHUB_INFO;
   }
-  // Return a default value in case of error
-  return EMPTY_GITHUB_INFO;
 };

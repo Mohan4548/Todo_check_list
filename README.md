@@ -9,6 +9,8 @@
 
 An interactive task management and checklist web application built with **React**, **TypeScript**, **Vite**, **Material UI (MUI)**, and **Emotion**, featuring direct JavaScript DOM manipulation, keyboard & click event listeners, `localStorage` data persistence, task completion checkboxes, categories, search/sorting, and automatic user profiles.
 
+**Live Demo (Vercel):** [https://todo-check-list-psi.vercel.app/](https://todo-check-list-psi.vercel.app/)
+
 ## Table of Contents
 
 - [Project Description](#project-description)
@@ -83,6 +85,7 @@ Beyond checklist management, the project highlights core frontend fundamentals a
 ├── LICENSE                      # MIT License
 ├── package.json                 # Dependencies and scripts
 ├── tsconfig.json                # TypeScript configuration
+├── vercel.json                  # Vercel SPA rewrite rules
 └── vite.config.ts               # Vite & Vitest configuration
 ```
 

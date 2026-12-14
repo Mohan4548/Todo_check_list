@@ -60,7 +60,7 @@ export const ProfileSidebar = () => {
   useEffect(() => {
     const fetchRepoInfo: () => Promise<void> = async () => {
       const { branchData } = await fetchGitHubInfo();
-      setLastUpdate(branchData.commit.commit.committer.date);
+      setLastUpdate(branchData?.commit?.commit?.committer?.date ?? null);
     };
 
     fetchRepoInfo();

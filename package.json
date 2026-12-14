@@ -1,5 +1,6 @@
 {
   "name": "todoapp",
+  "description": "Interactive Todo Check List web app with JavaScript DOM manipulation, click and Enter key event listeners, localStorage persistence, task completion checkboxes, and automatic user profiles.",
   "author": {
     "name": "Maciej Twaróg",
     "url": "https://github.com/maciekt07"

@@ -1,6 +1,17 @@
-# Todo App
+# Todo Check List
 
-A modern task management web application built with **React**, **TypeScript**, **Vite**, **Material UI (MUI)**, and **Emotion**, featuring direct JavaScript DOM manipulation, keyboard & click event listeners, `localStorage` data persistence, task completion checkboxes, categories, search/sorting, and automatic user profiles.
+A modern task management and checklist web application built with **React**, **TypeScript**, **Vite**, **Material UI (MUI)**, and **Emotion**, featuring direct JavaScript DOM manipulation, keyboard & click event listeners, `localStorage` data persistence, task completion checkboxes, categories, search/sorting, and automatic user profiles.
+
+## Project Description
+
+**Todo Check List** is an interactive browser-based productivity app designed to help users create, track, organize, and persist daily tasks without requiring a backend server. All tasks, categories, drafts, and user settings are stored directly in the browser using `localStorage`, ensuring data survives page reloads and stays synchronized across open tabs.
+
+Beyond standard checklist management, the project demonstrates core web fundamentals alongside modern React state management:
+
+- **JavaScript DOM Manipulation:** Dynamically updates the browser tab title (`document.title`), manages live status banners (`#quick-add-dom-status`), creates and cleans up temporary feedback badges (`document.createElement`, `appendChild`, `remove`), and scrolls/highlights newly created task cards in the DOM.
+- **Event Listeners (`click` & `Enter` key):** Handles native `click` and `keydown` (`Enter`) listeners for instant quick-add task creation on the home screen as well as keyboard-first submission across task creation, editing, and category forms.
+- **State Handling & `localStorage` Persistence:** Combines React context state with a reusable storage hook (`useStorageState`) and draft persistence helpers so tasks, completion states, and user profiles remain reliably saved locally.
+- **Personalized User Experience:** Automatically assigns a unique default username to every new or logged-out user while allowing custom names, profile avatars, theme customization, and one-click task completion checkboxes.
 
 ## Features
 

@@ -371,9 +371,11 @@ export const ProfileSidebar = () => {
             <span style={{ marginLeft: "6px", marginRight: "4px" }}>by</span>
             <a
               style={{ textDecoration: "none", color: "inherit" }}
-              href="https://github.com/maciekt07"
+              href="https://github.com/Mohan4548"
+              target="_blank"
+              rel="noopener noreferrer"
             >
-              maciekt07
+              Mohan4548
             </a>
           </CreditsContainer>
           <CreditsContainer>

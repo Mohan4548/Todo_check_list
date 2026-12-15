@@ -1,15 +1,15 @@
 import type { ManifestOptions } from "vite-plugin-pwa";
 
 const manifest: Partial<ManifestOptions> = {
-  name: "Todo App",
-  short_name: "Todo App",
+  name: "Todo Check List",
+  short_name: "Todo Check List",
   display: "standalone",
   scope: "/",
   start_url: "/",
   theme_color: "#7764E8",
   background_color: "#171D34",
   description:
-    "A fast and modern Todo app built with React, featuring task sharing via link, P2P Task Sync with WebRTC, theme customization, offline usage as a PWA, and caching for smooth performance. Made by github.com/maciekt07",
+    "A fast and modern Todo Check List app built with React, featuring DOM manipulation, keyboard & click listeners, localStorage persistence, theme customization, and offline PWA support. Made by github.com/Mohan4548",
   categories: ["productivity", "utilities", "lifestyle"],
   edge_side_panel: {
     preferred_width: 500,

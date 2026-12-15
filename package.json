@@ -2,8 +2,8 @@
   "name": "todo-check-list",
   "description": "Interactive Todo Check List web app with JavaScript DOM manipulation, click and Enter key event listeners, localStorage persistence, task completion checkboxes, and automatic user profiles.",
   "author": {
-    "name": "Maciej Twaróg",
-    "url": "https://github.com/maciekt07"
+    "name": "Mohan4548",
+    "url": "https://github.com/Mohan4548"
   },
   "private": true,
   "type": "module",

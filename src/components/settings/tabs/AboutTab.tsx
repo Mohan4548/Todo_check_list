@@ -18,16 +18,24 @@ export default function AboutTab() {
   return (
     <>
       <Typography variant="body1" sx={{ mb: 2 }}>
-        📝 A simple todo app project made using React.js and MUI with many features, including
-        sharing tasks via link, P2P synchronization using WebRTC, theme customization and offline
-        usage as a Progressive Web App (PWA).
+        📝 A modern Todo Check List app built with React, TypeScript, and MUI featuring quick-add
+        DOM controls, keyboard &amp; click listeners, localStorage persistence, task completion
+        checkboxes, and offline PWA support.
       </Typography>
-      <img src={baner} style={{ width: "100%", height: "auto" }} alt="Todo App Screenshot" />
+      <img src={baner} style={{ width: "100%", height: "auto" }} alt="Todo Check List Screenshot" />
       <Typography variant="caption" sx={{ display: "block", mt: 2 }}>
-        Created by <Link href="https://github.com/maciekt07">maciekt07</Link> <br />
+        Created by{" "}
+        <Link href="https://github.com/Mohan4548" target="_blank" rel="noopener noreferrer">
+          Mohan4548
+        </Link>{" "}
+        <br />
         Explore the project on GitHub:{" "}
-        <Link href="https://github.com/maciekt07/TodoApp" target="_blank" rel="noopener noreferrer">
-          Todo App Repository
+        <Link
+          href="https://github.com/Mohan4548/Todo_check_list"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Todo Check List Repository
         </Link>
       </Typography>
       {storageUsage !== undefined && storageUsage !== 0 && (

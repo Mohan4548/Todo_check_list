@@ -20,7 +20,7 @@ An interactive task management and checklist web application built with **React*
 - [Getting Started](#getting-started)
 - [Available Scripts](#available-scripts)
 - [Contributing](#contributing)
-- [License & Credits](#license--credits)
+- [License](#license)
 
 ## Project Description
 
@@ -131,6 +131,6 @@ Beyond checklist management, the project highlights core frontend fundamentals a
 
 Contributions are welcome! See [CONTRIBUTING.md](CONTRIBUTING.md) for setup instructions and PR checks.
 
-## License & Credits
+## License
 
-Licensed under the [MIT License](LICENSE). Originally based on [maciekt07/TodoApp](https://github.com/maciekt07/TodoApp).
+Licensed under the [MIT License](LICENSE).
